@@ -1,0 +1,60 @@
+{
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "total": 253.0,
+ "final": "冬日山脊线_摩旅VLOG_1080p.mp4",
+ "crop": "crop=2454:1380:53:0",
+ "sources": {
+  "650": "20261226130900_202650.MP4",
+  "651": "20261226131400_202651.MP4",
+  "652": "20261226132611_202652.MP4",
+  "654": "20261226133612_202654.MP4",
+  "657": "20261226135112_202657.MP4",
+  "661": "20261226141112_202661.MP4"
+ },
+ "crf_clip": 15,
+ "preset_clip": "veryfast",
+ "crf_final": 20,
+ "preset_final": "fast",
+ "grade": {
+  "eq": "eq=contrast=1.035:saturation=1.015:brightness=0.003:gamma=0.985",
+  "colorbalance": "colorbalance=rs=-0.012:gs=0.0:bs=0.022:rm=0.022:gm=0.006:bm=-0.016",
+  "vignette": "vignette=PI/6.0",
+  "unsharp": "unsharp=5:5:0.22:5:5:0.0"
+ },
+ "audio": "work/build/mix.wav",
+ "pip_videos": [
+  {
+   "name": "pip_map",
+   "path": "work/build/pip_map.mov",
+   "x": 1358,
+   "y": 188,
+   "t0": 2.55,
+   "t1": 17.684,
+   "fi": 0.55,
+   "fo": 0.55,
+   "z": 16
+  },
+  {
+   "name": "pip_temple",
+   "path": "work/build/pip_temple.mov",
+   "x": 1410,
+   "y": 760,
+   "t0": 180.8,
+   "t1": 187.4,
+   "fi": 0.5,
+   "fo": 0.5,
+   "z": 35
+  }
+ ],
+ "fonts": {
+  "song": "/System/Library/Fonts/Supplemental/Songti.ttc",
+  "sans": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "avenir": "/System/Library/Fonts/Avenir Next.ttc",
+  "din": "/System/Library/Fonts/Supplemental/DIN Alternate Bold.ttf"
+ },
+ "note": "sources 键可任意（短名），shots.json 里 src 引用它；crop 置空则直接缩放。pip_videos 与 assets_manifest.json 的 static/subs 一起被 09_final.py 按 z 排序叠加。"
+}

@@ -1,0 +1,46 @@
+{
+ "total": 253.0,
+ "sr": 48000,
+ "peak": 1.1,
+ "master_fade_in": 0.6,
+ "master_fade_out": 0.5,
+ "tracks": [
+  {
+   "path": "work/music_dl/Deliberate Thought.wav",
+   "offset": 0.0,
+   "src_in": 0.0,
+   "length": 174.5,
+   "gain_db": -2.0,
+   "fade_in": 2.0,
+   "fade_out": [
+    160.5,
+    169.8
+   ]
+  },
+  {
+   "path": "work/music_dl/Meditation_full.wav",
+   "offset": 162.0,
+   "src_in": 18.0,
+   "length": 91.5,
+   "gain_db": 3.2,
+   "fade_in": 7.5,
+   "fade_out": [
+    85.0,
+    90.7
+   ]
+  }
+ ],
+ "automation": [
+  {
+   "a": 0.0,
+   "b": 3.6,
+   "gain_db": 5.0
+  },
+  {
+   "a": 242.9,
+   "b": 253.0,
+   "gain_db": 4.0
+  }
+ ],
+ "note": "曲目须先 ffmpeg -ar 48000 -ac 2 转 wav；fade_out 是相对本曲起点的 [起, 止] 秒；automation 用于片头/片尾纯音乐段抬高 4~5dB（左边界 1.2s 线性过渡）"
+}
